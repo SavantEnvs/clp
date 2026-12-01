@@ -1,0 +1,11 @@
+project: savantenvs/clp
+target: fuzz_ffi_encoding
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ffi_encoding/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ffi_encoding
+    libfuzzer: true
+    timeout: 5
