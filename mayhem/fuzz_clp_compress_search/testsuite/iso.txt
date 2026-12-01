@@ -1,0 +1,6 @@
+*user?d=42*
+0 9999999999999
+[2023-06-15T08:30:00.123Z] user_id=42 action=login ip=192.168.1.10
+[2023-06-15T08:30:05.456Z] user_id=17 action=logout ip=192.168.1.11
+no timestamp here value=-3.25 count 12345678901
+[2023-06-15T08:31:00.000Z] user_id=42 action=purchase amount=19.99

@@ -1,0 +1,3 @@
+# Build context pruning for mayhem/Dockerfile (.git is kept: the image carries full history).
+build/
+**/node_modules/

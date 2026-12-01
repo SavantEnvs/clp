@@ -1,0 +1,11 @@
+project: savantenvs/clp
+target: fuzz_clp_s_archive_reader
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_clp_s_archive_reader/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_clp_s_archive_reader
+    libfuzzer: true
+    timeout: 10
