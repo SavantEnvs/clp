@@ -1,0 +1,2 @@
+{"timestamp":"2024-01-02T03:04:05.678Z","level":"INFO","msg":"user 1234 logged in from 10.0.0.1","n":3.25,"ok":true}
+{"timestamp":"2024-01-02T03:04:06.001Z","level":"WARN","msg":"disk 87% full","tags":["a","b",1,null],"nested":{"x":-7,"y":{"z":"q"}}}
