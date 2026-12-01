@@ -1,0 +1,5 @@
+hello
+
+hello world 1
+hello world 2
+plain text without timestamps 0xdeadbeef
